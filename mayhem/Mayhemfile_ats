@@ -1,0 +1,9 @@
+project: savantenvs/ADIOS2
+target: fuzz_ats
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ats/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ats
+    libfuzzer: true
+    timeout: 10
